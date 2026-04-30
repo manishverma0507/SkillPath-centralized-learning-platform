@@ -1,4 +1,4 @@
-# SkillPath
+# SkillPath - Centralized Learning Platform
 
 A comprehensive learning management platform built with modern web technologies to help users learn, track progress, and compete on a global leaderboard.
 
@@ -37,49 +37,6 @@ A comprehensive learning management platform built with modern web technologies 
 - TypeScript
 
 ## 📁 Project Structure
-
-```
-SkillPath/
-├── app/                          # Next.js app directory
-│   ├── layout.tsx               # Root layout
-│   ├── page.tsx                 # Home page
-│   ├── globals.css              # Global styles
-│   ├── login/                   # Login page
-│   ├── signup/                  # Signup page
-│   └── dashboard/               # Protected dashboard routes
-│       ├── layout.tsx
-│       ├── page.tsx
-│       ├── certificates/        # Certificates module
-│       ├── chat/                # Chat module
-│       ├── leaderboard/         # Leaderboard module
-│       ├── quizzes/             # Quizzes module
-│       ├── roadmaps/            # Roadmaps module
-│       ├── settings/            # Settings module
-│       └── tests/               # Tests module
-├── components/                  # Reusable React components
-│   ├── auth/                    # Authentication components
-│   ├── dashboard/               # Dashboard-related components
-│   ├── certificates/            # Certificate components
-│   ├── chat/                    # Chat components
-│   ├── leaderboard/             # Leaderboard components
-│   ├── quiz/                    # Quiz components
-│   ├── roadmap/                 # Roadmap components
-│   ├── settings/                # Settings components
-│   ├── test/                    # Test components
-│   ├── theme-provider.tsx       # Theme provider component
-│   └── ui/                      # Shadcn/ui components
-├── hooks/                       # Custom React hooks
-│   ├── use-mobile.ts           # Mobile detection hook
-│   └── use-toast.ts            # Toast notification hook
-├── lib/                         # Utility functions
-│   └── utils.ts                # General utilities
-├── public/                      # Static assets
-├── styles/                      # Global styles
-├── package.json                 # Project dependencies
-├── tsconfig.json               # TypeScript configuration
-├── next.config.mjs             # Next.js configuration
-├── postcss.config.mjs          # PostCSS configuration
-└── components.json             # Component configuration
 
 ```
 
